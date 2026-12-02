@@ -1,0 +1,123 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<manifest identifier="_6XAczdXSgsV" version="1.0" xmlns="http://www.imsproject.org/xsd/imscp_rootv1p1p2" xmlns:adlcp="http://www.adlnet.org/xsd/adlcp_rootv1p2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.imsproject.org/xsd/imscp_rootv1p1p2 imscp_rootv1p1p2.xsd http://www.imsglobal.org/xsd/imsmd_rootv1p2p1 imsmd_rootv1p2p1.xsd http://www.adlnet.org/xsd/adlcp_rootv1p2 adlcp_rootv1p2.xsd">
+  <metadata>
+    <schema>ADL SCORM</schema>
+    <schemaversion>1.2</schemaversion>
+    <lom xmlns="http://www.imsglobal.org/xsd/imsmd_rootv1p2p1" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.imsglobal.org/xsd/imsmd_rootv1p2p1 imsmd_rootv1p2p1.xsd">
+      <general>
+        <title>
+          <langstring xml:lang="x-none">Care_Management</langstring>
+        </title>
+      </general>
+      <lifecycle>
+        <version>
+          <langstring xml:lang="x-none">1</langstring>
+        </version>
+        <status>
+          <source>
+            <langstring xml:lang="x-none">LOMv1.0</langstring>
+          </source>
+          <value>
+            <langstring xml:lang="x-none">Final</langstring>
+          </value>
+        </status>
+      </lifecycle>
+      <metametadata>
+        <metadatascheme>ADL SCORM 1.2</metadatascheme>
+      </metametadata>
+      <educational>
+        <typicallearningtime>
+          <datetime>PT0H0M0S</datetime>
+        </typicallearningtime>
+      </educational>
+      <rights>
+        <cost>
+          <source>
+            <langstring xml:lang="x-none">LOMv1.0</langstring>
+          </source>
+          <value>
+            <langstring xml:lang="x-none">yes</langstring>
+          </value>
+        </cost>
+        <copyrightandotherrestrictions>
+          <source>
+            <langstring xml:lang="x-none">LOMv1.0</langstring>
+          </source>
+          <value>
+            <langstring xml:lang="x-none">yes</langstring>
+          </value>
+        </copyrightandotherrestrictions>
+      </rights>
+    </lom>
+  </metadata>
+  <organizations default="Care_Management_ORG">
+    <organization identifier="Care_Management_ORG">
+      <title>Care_Management</title>
+      <item identifier="Carema_sensibleDaten_SCO" isvisible="true" identifierref="__6XAczdXSgsV_RES">
+        <title>Care_Management</title>
+      </item>
+    </organization>
+  </organizations>
+  <resources>
+    <resource identifier="__6XAczdXSgsV_RES" type="webcontent" href="index_lms.html" adlcp:scormtype="sco">
+      <file href="story_content/thumbnail.jpg" />
+      <file href="mobile/6mg1w9zCrxl.png" />
+      <file href="mobile/6K9MTXdhQEd.png" />
+      <file href="mobile/6eoibc3kc2I.png" />
+      <file href="mobile/5XovFoMNf8Y.png" />
+      <file href="story_content/video_5eogJ5tn1gA_5_48_960x540.mp4" />
+      <file href="story_content/6LIOTPMJFAq_captions.js" />
+      <file href="mobile/poster_6LIOTPMJFAq_video_5eogJ5tn1gA_5_48_960x540.jpg" />
+      <file href="story_content/6LIOTPMJFAq_transcripts.js" />
+      <file href="mobile/6CEW6hLpbPp.gif" />
+      <file href="story_content/5ZSF4Kiki1h_44100_48_0.mp3" />
+      <file href="mobile/6jkco40Q8v6.gif" />
+      <file href="story_content/6OqJJgoOhXx_44100_48_0.mp3" />
+      <file href="story_content/video_5xR95lRLKhn_5_48_960x540.mp4" />
+      <file href="mobile/poster_6ih5CN8TUJj_video_5xR95lRLKhn_5_48_960x540.jpg" />
+      <file href="mobile/6p4UCU61z6J.jpg" />
+      <file href="mobile/68fw3swoErl.jpg" />
+      <file href="mobile/5qvT3XGP5hN.png" />
+      <file href="mobile/6oedaiX9u2h.png" />
+      <file href="mobile/5zpHjfJKJ8D.png" />
+      <file href="mobile/5bunySaxfcH.png" />
+      <file href="mobile/5dQchhJxYdi.png" />
+      <file href="meta.xml" />
+      <file href="story_content/triggers.js" />
+      <file href="story_content/user.js" />
+      <file href="mobile/Shape5XSKDstjnKF.png" />
+      <file href="mobile/Shape5mYxHzW64WF.png" />
+      <file href="mobile/Shape6HNAAGeDAw2.png" />
+      <file href="mobile/Shape6rZRMZ2udrq.png" />
+      <file href="mobile/Shape641qexY5Zcs.png" />
+      <file href="mobile/Shape5tX1D26PtAY.png" />
+      <file href="html5/data/css/output.min.css" />
+      <file href="html5/data/js/5sCy1bzv1pF.js" />
+      <file href="html5/data/js/685vMfIxkGc.js" />
+      <file href="html5/data/js/6fTqWwk6MIO.js" />
+      <file href="html5/data/js/6H36rfoVtOT.js" />
+      <file href="html5/data/js/6KIZHUeHUlD.js" />
+      <file href="html5/data/js/6VvFOQduINC.js" />
+      <file href="html5/data/js/data.js" />
+      <file href="html5/data/js/frame.js" />
+      <file href="html5/data/js/paths.js" />
+      <file href="html5/lib/scripts/bootstrapper.min.js" />
+      <file href="html5/lib/scripts/frame.desktop.min.js" />
+      <file href="html5/lib/scripts/frame.mobile.min.js" />
+      <file href="html5/lib/scripts/slides.min.js" />
+      <file href="html5/lib/stylesheets/desktop.min.css" />
+      <file href="html5/lib/stylesheets/mobile.min.css" />
+      <file href="html5/lib/stylesheets/mobile-fonts/open-sans-bold.woff" />
+      <file href="html5/lib/stylesheets/mobile-fonts/open-sans-light.woff" />
+      <file href="html5/lib/stylesheets/mobile-fonts/open-sans-regular.woff" />
+      <file href="analytics-frame.html" />
+      <file href="story.html" />
+      <file href="index_lms.html" />
+      <file href="lms/AICCComm.html" />
+      <file href="lms/blank.html" />
+      <file href="lms/browsersniff.js" />
+      <file href="lms/goodbye.html" />
+      <file href="lms/scormdriver.js" />
+    </resource>
+  </resources>
+</manifest>
